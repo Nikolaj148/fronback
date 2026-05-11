@@ -1,0 +1,14 @@
+{
+  "name": "archivist-landing",
+  "version": "1.0.0",
+  "description": "Responsywna strona informacyjna z prostym backendem Express i bazą SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node init-db.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Archivist | Kreator postaci D&D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <span>THE ARCHIVIST</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Otwórz menu">
+        ☰
+      </button>
+      <nav aria-label="Nawigacja strony">
+        <ul class="nav-list">
+          <li><a href="#home">Sanctuary</a></li>
+          <li><a href="#about">O Archiwum</a></li>
+          <li><a href="#fate">Archetypy</a></li>
+          <li><a href="#archetypes">Galeria</a></li>
+          <li><a href="#ritual">Twój Bohater</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">Świątynia Legendy</p>
+        <h1>Wykreuj Swoją Legendę</h1>
+        <p class="hero-text">The Archivist to miejsce, gdzie twoją wyobraźnię zamieniamy w postać gotową do przygód. Wybierz archetyp, opowiedz swoją historię, i niech los na zawsze zapamiętaj twoje imię.</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#ritual">Zacznij tworzenie</a>
+          <a class="button-secondary" href="#archetypes">Poznaj archetypy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Znamy Twoją Marzenie</p>
+          <h2>Co to jest The Archivist?</h2>
+        </div>
+        <p>To więcej niż generator postaci. To świąd, gdzie każdy bohater, każda historia, każdy wybór ma znaczenie. Archiwum przechowuje archetypy wszechczasów — od nieustraszonych wojowników po tajemniczych czarodziejów. Ty tworzysz, my zapamiętujemy.</p>
+      </div>
+      <div class="content-split">
+        <div>
+          <article class="feature-card">
+            <h3>✨ Archetypy Czasu</h3>
+            <p>Dziesięć archetypów czeka na ciebie — każdy z własną ścieżką, umiejętnościami i przeznaczeniem. Od Wojownika chroniącego słabszych po Mniszka opanowującego swoje ciało jako broń.</p>
+          </article>
+          <article class="feature-card">
+            <h3>📖 Twoja Historia</h3>
+            <p>Każda postać to opowieść. Wpisz imię, wybierz ścieżkę, opisz pochodzenie swojego bohatera. Archetypy ożywają, gdy nalepszy ich głos i historię.</p>
+          </article>
+        </div>
+        <figure>
+          <img src="assets/archetype-illustration.svg" alt="Magiczny symbol archetypu otoczony złotą aurą" width="640" height="480" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section container" id="fate">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Trzy Filary Mocy</p>
+          <h2>Jak Działają Archetypy</h2>
+        </div>
+        <p>Każdy archetyp został opracowany na bazie tysięcy postaci z legend. Rozumiemy, co sprawia, że postać żyje.</p>
+      </div>
+      <div class="stats-row">
+        <article class="stats-card">
+          <h3>⚔️ Mechanika Równowagi</h3>
+          <p>Sześć atrybutów: Siła, Zwinność, Wytrzymałość, Inteligencja, Mądrość, Charyzma. Każdy archetyp ma swoją specjalizację. Dostosuj liczby do wizji swojego bohatera.</p>
+        </article>
+        <article class="stats-card">
+          <h3>📚 Opowieść i Tożsamość</h3>
+          <p>Nie chcemy tylko liczb. Wpisz historię. Kim jest Twój bohater? Skąd pochodzi? Co motywuje jego czyny? Każda postać zasługuje na głos.</p>
+        </article>
+        <article class="stats-card">
+          <h3>🎭 Dziedzictwo Archetypów</h3>
+          <p>Wojownik, Mag, Łotrzyk, Druid, Kapłan, Łowca, Paladyn, Bard, Czarodziej, Mnich. Dziesięć ścieżek, każda z własnym przeznaczeniem.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="archetypes">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Galeria Postaci</p>
+          <h2>Archetypy Wszechczasów</h2>
+        </div>
+        <p>Oto archetypy przechowywane w Archiwum. Każdy czeka na swojego twórcę. Czy zechcesz przywołać któregoś z nich?</p>
+      </div>
+      <div class="status-banner" aria-live="polite">
+        <p class="api-status">Ładowanie galerii archetypów...</p>
+      </div>
+      <div class="archetype-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section container" id="ritual">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Kosmiczny Rytuał</p>
+          <h2>Wykreuj Swojego Bohatera</h2>
+        </div>
+        <p>Tutaj magia się dzieje. Wpisz imię, wybierz ścieżkę, opisz historię i ustawów atrybuty. Twój bohater ożyje w Archiwum na zawsze.</p>
+      </div>
+      <div class="ritual-grid">
+        <article class="creator-card">
+          <form id="character-form">
+            <div class="field-group">
+              <label for="character-name">🗡️ Imię Twojego Bohatera</label>
+              <input id="character-name" type="text" placeholder="Wprowadź imię legendy..." required />
+            </div>
+
+            <div class="field-group">
+              <label for="character-class">🌟 Ścieżka (Archetyp)</label>
+              <select id="character-class" required>
+                <option value="">Wybierz swoją ścieżkę...</option>
+                <option>⚔️ Wojownik</option>
+                <option>🔮 Mag</option>
+                <option>🗡️ Łotrzyk</option>
+                <option>🌿 Druid</option>
+                <option>✨ Kapłan</option>
+                <option>🏹 Łowca</option>
+                <option>⚡ Paladyn</option>
+                <option>🎵 Bard</option>
+                <option>📖 Czarodziej</option>
+                <option>👊 Mnich</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="character-background">📖 Historia Powstania</label>
+              <textarea id="character-background" placeholder="Opowiedz krótko kim jest Twój bohater. Skąd pochodzi? Jakie są jego marzenia?" required></textarea>
+            </div>
+
+            <div class="attributes-header">
+              <h4>⚔️ Atrybuty Bohatera</h4>
+              <p>Sześć filarów mocy. Rozłóż 60 punktów między atrybuty (każdy od 3 do 20).</p>
+            </div>
+
+            <div class="attributes-group">
+              <div class="attribute-field">
+                <label for="attribute-strength">💪 Siła</label>
+                <input id="attribute-strength" type="number" min="3" max="20" value="10" required />
+                <span class="attr-desc">Fizyczna potęga, rękoczynność</span>
+              </div>
+              <div class="attribute-field">
+                <label for="attribute-dexterity">🎯 Zwinność</label>
+                <input id="attribute-dexterity" type="number" min="3" max="20" value="10" required />
+                <span class="attr-desc">Refleks, równowaga, trafność</span>
+              </div>
+              <div class="attribute-field">
+                <label for="attribute-constitution">❤️ Wytrzymałość</label>
+                <input id="attribute-constitution" type="number" min="3" max="20" value="10" required />
+                <span class="attr-desc">Zdrowie, odporność na bólu</span>
+              </div>
+              <div class="attribute-field">
+                <label for="attribute-intelligence">🧠 Inteligencja</label>
+                <input id="attribute-intelligence" type="number" min="3" max="20" value="10" required />
+                <span class="attr-desc">Rozum, wiedza, analiza</span>
+              </div>
+              <div class="attribute-field">
+                <label for="attribute-wisdom">👁️ Mądrość</label>
+                <input id="attribute-wisdom" type="number" min="3" max="20" value="10" required />
+                <span class="attr-desc">Intuicja, percepcja, duchowość</span>
+              </div>
+              <div class="attribute-field">
+                <label for="attribute-charisma">✨ Charyzma</label>
+                <input id="attribute-charisma" type="number" min="3" max="20" value="10" required />
+                <span class="attr-desc">Magnetyzm, perswazja, obecność</span>
+              </div>
+            </div>
+
+            <div class="form-status" aria-live="polite"></div>
+
+            <div class="cta-row">
+              <button class="button-primary" type="submit">✨ Zapieczętuj Legendę</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="profile-card">
+          <h3>🎭 Ścieżki do Wyboru</h3>
+          <p>Każda ścieżka oferuje unikalną moc i wyzwanie. Poznaj archetypy:</p>
+          <ul class="profile-list">
+            <li><strong>⚔️ Wojownik</strong> — Niezniszczalny w boju, mistrz broni i zbroi.</li>
+            <li><strong>🔮 Mag</strong> — Władca zaklęć, rzędy magii wygina do swojej woli.</li>
+            <li><strong>🗡️ Łotrzyk</strong> — Cień nocy, uderza z zaskoczenia i bezszumnie ucieka.</li>
+            <li><strong>🌿 Druid</strong> — Głos natury, przemienia się i przywołuje zwierzęta.</li>
+            <li><strong>✨ Kapłan</strong> — Strażnik wiary, leczy sojuszników boską mocą.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <p class="eyebrow">The Archivist</p>
+        <p class="footer-copy">Archiwum Postaci © 2026. Każda legenda zostaje zapamiętana na zawsze.</p>
+      </div>
+      <ul class="footer-links" aria-label="Linki pomocnicze">
+        <li><a href="#home">Sanctuary</a></li>
+        <li><a href="#about">O Archiwum</a></li>
+        <li><a href="#ritual">Tworzenie Postaci</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
